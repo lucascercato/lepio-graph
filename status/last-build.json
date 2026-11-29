@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "graph-20261129-0758",
- "built_at": "2026-11-29T08:05:12Z",
- "recipe_commit": "3d6628a428e6dd7543c1e673a26b0a3ff55eb17b",
+ "tag": "graph-20261129-1026",
+ "built_at": "2026-11-29T10:33:33Z",
+ "recipe_commit": "4fa3f401137c0920a521ee5e69e03b504d53ac1b",
  "otp_image": "opentripplanner/opentripplanner:2.10.0@sha256:8d54e5c589186707ee365417f2202dc878c451fa3001b8edff07019531100933",
  "gtfs": {
   "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
@@ -20,8 +20,8 @@
   "filtered_bytes": 98485475
  },
  "graph": {
-  "sha256": "2107146c11f9865e3522ae1e5e1059882524a80dc9e344ab786cd726a8d6a74e",
-  "bytes": 560554477
+  "sha256": "ddb330ef455a29d1a13668fa6c9bc1e50af234b0fef38b5e686c91308691cd8f",
+  "bytes": 560553806
  },
  "runner": {
   "cpus": 4,
@@ -34,36 +34,36 @@
   "exit_code": 0,
   "heap_cap_mb": 8000,
   "seconds": 102,
-  "container_peak_mb": 5791,
-  "anon_peak_mb": 5390,
+  "container_peak_mb": 5787,
+  "anon_peak_mb": 5398,
   "full_gcs": 1,
-  "young_gcs": 343,
+  "young_gcs": 344,
   "gc_pause_total_s": 21,
-  "live_after_full_gc_max_mb": 1137,
-  "occupancy_before_gc_max_mb": 4283
+  "live_after_full_gc_max_mb": 1135,
+  "occupancy_before_gc_max_mb": 4289
  },
  "transit": {
   "exit_code": 0,
   "heap_cap_mb": 12000,
-  "seconds": 172,
-  "container_peak_mb": 10129,
-  "anon_peak_mb": 9615,
+  "seconds": 174,
+  "container_peak_mb": 10126,
+  "anon_peak_mb": 9610,
   "full_gcs": 1,
   "young_gcs": 120,
   "gc_pause_total_s": 27,
   "live_after_full_gc_max_mb": 4383,
-  "occupancy_before_gc_max_mb": 8812
+  "occupancy_before_gc_max_mb": 8769
  },
  "serve": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 22,
-  "container_peak_mb": 4645,
-  "anon_peak_mb": 4631,
+  "seconds": 23,
+  "container_peak_mb": 4287,
+  "anon_peak_mb": 4274,
   "full_gcs": 0,
-  "young_gcs": 30,
+  "young_gcs": 29,
   "gc_pause_total_s": 2,
   "live_after_full_gc_max_mb": null,
-  "occupancy_before_gc_max_mb": 3938
+  "occupancy_before_gc_max_mb": 3796
  }
 }
