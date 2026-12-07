@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "graph-20261207-0857",
- "built_at": "2026-12-07T09:06:22Z",
- "recipe_commit": "30609342159b2b0f90b2545f42f52a93be6f3ff6",
+ "tag": "graph-20261207-1135",
+ "built_at": "2026-12-07T11:46:38Z",
+ "recipe_commit": "732804a5341bd7b7633ddc515137f19ec1e80641",
  "otp_image": "opentripplanner/opentripplanner:2.10.0@sha256:8d54e5c589186707ee365417f2202dc878c451fa3001b8edff07019531100933",
  "gtfs": {
   "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
@@ -19,8 +19,8 @@
   "filtered_bytes": 98597735
  },
  "graph": {
-  "sha256": "82fa2ed1fc9e976c95314d0f2aaf41cd97f77f3f2db532487ca0a22ca78e2e3f",
-  "bytes": 585455944
+  "sha256": "9baf8b7f3a08aa615fcb87f43ea9b71cd96725288d8d6b6a688cedc1f5d0055c",
+  "bytes": 585456954
  },
  "runner": {
   "cpus": 4,
@@ -32,37 +32,37 @@
  "streets": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 118,
-  "container_peak_mb": 5885,
-  "anon_peak_mb": 5357,
+  "seconds": 122,
+  "container_peak_mb": 5860,
+  "anon_peak_mb": 5460,
   "full_gcs": 1,
-  "young_gcs": 344,
+  "young_gcs": 343,
   "gc_pause_total_s": 22,
   "live_after_full_gc_max_mb": 1142,
-  "occupancy_before_gc_max_mb": 4287
+  "occupancy_before_gc_max_mb": 4289
  },
  "transit": {
   "exit_code": 0,
   "heap_cap_mb": 12000,
-  "seconds": 207,
-  "container_peak_mb": 10863,
-  "anon_peak_mb": 10326,
+  "seconds": 204,
+  "container_peak_mb": 10913,
+  "anon_peak_mb": 10314,
   "full_gcs": 1,
-  "young_gcs": 697,
+  "young_gcs": 684,
   "gc_pause_total_s": 33,
   "live_after_full_gc_max_mb": 4892,
-  "occupancy_before_gc_max_mb": 9485
+  "occupancy_before_gc_max_mb": 9484
  },
  "serve": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 28,
-  "container_peak_mb": 4331,
-  "anon_peak_mb": 4317,
+  "seconds": 29,
+  "container_peak_mb": 5039,
+  "anon_peak_mb": 5024,
   "full_gcs": 0,
-  "young_gcs": 32,
+  "young_gcs": 31,
   "gc_pause_total_s": 2,
   "live_after_full_gc_max_mb": null,
-  "occupancy_before_gc_max_mb": 3459
+  "occupancy_before_gc_max_mb": 4235
  }
 }
