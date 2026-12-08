@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "graph-20261208-1117",
- "built_at": "2026-12-08T11:24:08Z",
- "recipe_commit": "2d7a321734d60fa376dffacdc57f57978d693d2f",
+ "tag": "graph-20261208-1315",
+ "built_at": "2026-12-08T13:22:44Z",
+ "recipe_commit": "5743c7c697d81a8724d7f43b1289cc7124a8a42f",
  "otp_image": "opentripplanner/opentripplanner:2.10.0@sha256:8d54e5c589186707ee365417f2202dc878c451fa3001b8edff07019531100933",
  "gtfs": {
   "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
@@ -20,8 +20,8 @@
   "filtered_bytes": 98601684
  },
  "graph": {
-  "sha256": "a238cc1a31f2d24041fac8f4f350dd907968a6f2037cb940eb742ae134a1b9db",
-  "bytes": 587271702
+  "sha256": "f9489fe20f6a24d1e93231be77d86c22474d49fae74d4fcde0875f7d2ab13675",
+  "bytes": 587271470
  },
  "runner": {
   "cpus": 4,
@@ -33,37 +33,37 @@
  "streets": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 106,
-  "container_peak_mb": 5872,
-  "anon_peak_mb": 5464,
+  "seconds": 104,
+  "container_peak_mb": 5835,
+  "anon_peak_mb": 5433,
   "full_gcs": 1,
-  "young_gcs": 345,
+  "young_gcs": 342,
   "gc_pause_total_s": 21,
   "live_after_full_gc_max_mb": 1141,
-  "occupancy_before_gc_max_mb": 4287
+  "occupancy_before_gc_max_mb": 4296
  },
  "transit": {
   "exit_code": 0,
   "heap_cap_mb": 12000,
-  "seconds": 189,
-  "container_peak_mb": 10835,
-  "anon_peak_mb": 10235,
+  "seconds": 192,
+  "container_peak_mb": 11037,
+  "anon_peak_mb": 10455,
   "full_gcs": 1,
-  "young_gcs": 131,
-  "gc_pause_total_s": 30,
-  "live_after_full_gc_max_mb": 5013,
-  "occupancy_before_gc_max_mb": 9610
+  "young_gcs": 703,
+  "gc_pause_total_s": 33,
+  "live_after_full_gc_max_mb": 5023,
+  "occupancy_before_gc_max_mb": 9620
  },
  "serve": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
   "seconds": 23,
-  "container_peak_mb": 4240,
-  "anon_peak_mb": 4227,
+  "container_peak_mb": 4666,
+  "anon_peak_mb": 4652,
   "full_gcs": 0,
   "young_gcs": 31,
   "gc_pause_total_s": 2,
   "live_after_full_gc_max_mb": null,
-  "occupancy_before_gc_max_mb": 3918
+  "occupancy_before_gc_max_mb": 4238
  }
 }
