@@ -1,26 +1,26 @@
 {
  "schema": 1,
- "tag": "graph-20261211-1813",
- "built_at": "2026-12-11T18:24:02Z",
- "recipe_commit": "499f29908b8f305a9f13ab81d3dfdff8a75fbd3a",
+ "tag": "graph-20261212-1506",
+ "built_at": "2026-12-12T15:14:53Z",
+ "recipe_commit": "11a40ad27fa6b3da53b332b7f2057eb1814f524d",
  "otp_image": "opentripplanner/opentripplanner:2.10.0@sha256:8d54e5c589186707ee365417f2202dc878c451fa3001b8edff07019531100933",
  "gtfs": {
   "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
-  "etag": "bee6002-662502fe97a40",
-  "sha256": "1af486c20e6068ca009114bd68896ff8270e4eb03923e24f664daf91cc67b606",
-  "bytes": 200171522
+  "etag": "b069727-662643ffc1280",
+  "sha256": "62d105ce53167706b203d5bf50579d1a7f9f07801c60e45dfa0ea53db4f06dac",
+  "bytes": 184981287
  },
  "osm": {
   "sources": [
    "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf"
   ],
-  "last_modified": "Fri, 11 Dec 2026 00:36:16 GMT",
-  "bytes": 420134641,
-  "filtered_bytes": 98666761
+  "last_modified": "Sat, 12 Dec 2026 00:45:44 GMT",
+  "bytes": 420269144,
+  "filtered_bytes": 98690860
  },
  "graph": {
-  "sha256": "f27b6a73967c0589c08adc54e26e6bcc8edec90188d61c573a25ef3f6753185b",
-  "bytes": 590853994
+  "sha256": "29327207114b166fe8ec944b968a92968509656a4a8c7dbecc014aa965168525",
+  "bytes": 587825388
  },
  "runner": {
   "cpus": 4,
@@ -32,37 +32,37 @@
  "streets": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 130,
-  "container_peak_mb": 5831,
-  "anon_peak_mb": 5435,
+  "seconds": 128,
+  "container_peak_mb": 5925,
+  "anon_peak_mb": 5398,
   "full_gcs": 1,
   "young_gcs": 345,
-  "gc_pause_total_s": 24,
-  "live_after_full_gc_max_mb": 1143,
-  "occupancy_before_gc_max_mb": 4286
+  "gc_pause_total_s": 23,
+  "live_after_full_gc_max_mb": 1146,
+  "occupancy_before_gc_max_mb": 4296
  },
  "transit": {
   "exit_code": 0,
   "heap_cap_mb": 12000,
-  "seconds": 231,
-  "container_peak_mb": 12403,
-  "anon_peak_mb": 11841,
+  "seconds": 227,
+  "container_peak_mb": 10921,
+  "anon_peak_mb": 10320,
   "full_gcs": 1,
-  "young_gcs": 755,
-  "gc_pause_total_s": 38,
-  "live_after_full_gc_max_mb": 5444,
-  "occupancy_before_gc_max_mb": 10048
+  "young_gcs": 448,
+  "gc_pause_total_s": 36,
+  "live_after_full_gc_max_mb": 5245,
+  "occupancy_before_gc_max_mb": 9838
  },
  "serve": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
   "seconds": 29,
-  "container_peak_mb": 5751,
-  "anon_peak_mb": 5732,
+  "container_peak_mb": 3984,
+  "anon_peak_mb": 3971,
   "full_gcs": 0,
-  "young_gcs": 30,
+  "young_gcs": 32,
   "gc_pause_total_s": 2,
   "live_after_full_gc_max_mb": null,
-  "occupancy_before_gc_max_mb": 5154
+  "occupancy_before_gc_max_mb": 3486
  }
 }
