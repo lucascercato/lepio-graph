@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "graph-20261216-1329",
- "built_at": "2026-12-16T13:48:36Z",
- "recipe_commit": "db84f2e960c29cc9caeb30b12aed72d606eeabf1",
+ "tag": "graph-20261217-0638",
+ "built_at": "2026-12-17T06:49:50Z",
+ "recipe_commit": "9f003a0c89a607f7f3f43bc3025016341a32efe5",
  "otp_image": "opentripplanner/opentripplanner:2.10.0@sha256:8d54e5c589186707ee365417f2202dc878c451fa3001b8edff07019531100933",
  "gtfs": {
   "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
@@ -14,13 +14,13 @@
   "sources": [
    "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf"
   ],
-  "last_modified": "Wed, 16 Dec 2026 00:12:46 GMT",
-  "bytes": 420785155,
-  "filtered_bytes": 98879510
+  "last_modified": "Thu, 17 Dec 2026 00:16:50 GMT",
+  "bytes": 420949620,
+  "filtered_bytes": 98950967
  },
  "graph": {
-  "sha256": "759be3c300db5fb1e9a3eb9652df77e6b2a9164cf7b3cdb867e3903c67558051",
-  "bytes": 588754451
+  "sha256": "9b07f9edcbb3afa8f65bd90c725c8c481f00485cd4addf0144ae9812bcee2a25",
+  "bytes": 589342380
  },
  "runner": {
   "cpus": 4,
@@ -32,37 +32,37 @@
  "streets": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 132,
-  "container_peak_mb": 5957,
-  "anon_peak_mb": 5435,
+  "seconds": 127,
+  "container_peak_mb": 5978,
+  "anon_peak_mb": 5448,
   "full_gcs": 1,
-  "young_gcs": 346,
-  "gc_pause_total_s": 24,
-  "live_after_full_gc_max_mb": 1147,
-  "occupancy_before_gc_max_mb": 4301
+  "young_gcs": 338,
+  "gc_pause_total_s": 22,
+  "live_after_full_gc_max_mb": 1152,
+  "occupancy_before_gc_max_mb": 4324
  },
  "transit": {
   "exit_code": 0,
   "heap_cap_mb": 12000,
-  "seconds": 221,
-  "container_peak_mb": 10834,
-  "anon_peak_mb": 10232,
+  "seconds": 215,
+  "container_peak_mb": 11061,
+  "anon_peak_mb": 10458,
   "full_gcs": 1,
-  "young_gcs": 422,
+  "young_gcs": 684,
   "gc_pause_total_s": 35,
-  "live_after_full_gc_max_mb": 5117,
-  "occupancy_before_gc_max_mb": 9693
+  "live_after_full_gc_max_mb": 5157,
+  "occupancy_before_gc_max_mb": 9730
  },
  "serve": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 29,
-  "container_peak_mb": 4504,
-  "anon_peak_mb": 4491,
+  "seconds": 28,
+  "container_peak_mb": 5113,
+  "anon_peak_mb": 5098,
   "full_gcs": 0,
-  "young_gcs": 32,
+  "young_gcs": 27,
   "gc_pause_total_s": 2,
   "live_after_full_gc_max_mb": null,
-  "occupancy_before_gc_max_mb": 3811
+  "occupancy_before_gc_max_mb": 4742
  }
 }
