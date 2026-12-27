@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "graph-20261227-0636",
- "built_at": "2026-12-27T06:49:14Z",
- "recipe_commit": "94a0169e1004b855ed540e9d6b2352a13f6c2c96",
+ "tag": "graph-20261227-0851",
+ "built_at": "2026-12-27T08:58:24Z",
+ "recipe_commit": "2ffd5f007781c2ab638b8f1e690b28a9779940ff",
  "otp_image": "opentripplanner/opentripplanner:2.10.0@sha256:8d54e5c589186707ee365417f2202dc878c451fa3001b8edff07019531100933",
  "gtfs": {
   "url": "https://www.transportforireland.ie/transitData/Data/GTFS_All.zip",
@@ -19,12 +19,12 @@
   "filtered_bytes": 99135641
  },
  "graph": {
-  "sha256": "9e448d543818d713a87990ef02424654a7e94db75aa9b547c6a7d1639f57cadb",
+  "sha256": "44ad3796959d22db2785d1befef1ec981ae8084458c2a04cb2a8c5bcef5e0140",
   "bytes": 570537886
  },
  "runner": {
   "cpus": 4,
-  "mem_total_mb": 15983,
+  "mem_total_mb": 15982,
   "platform": "github-actions",
   "otp_mode": "docker",
   "network_isolated": true
@@ -32,37 +32,37 @@
  "streets": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 114,
-  "container_peak_mb": 5869,
-  "anon_peak_mb": 5466,
+  "seconds": 122,
+  "container_peak_mb": 5853,
+  "anon_peak_mb": 5454,
   "full_gcs": 1,
-  "young_gcs": 347,
+  "young_gcs": 350,
   "gc_pause_total_s": 21,
-  "live_after_full_gc_max_mb": 1146,
-  "occupancy_before_gc_max_mb": 4304
+  "live_after_full_gc_max_mb": 1147,
+  "occupancy_before_gc_max_mb": 4300
  },
  "transit": {
   "exit_code": 0,
   "heap_cap_mb": 12000,
-  "seconds": 180,
-  "container_peak_mb": 10605,
-  "anon_peak_mb": 10022,
+  "seconds": 199,
+  "container_peak_mb": 10609,
+  "anon_peak_mb": 10036,
   "full_gcs": 1,
   "young_gcs": 122,
-  "gc_pause_total_s": 27,
+  "gc_pause_total_s": 28,
   "live_after_full_gc_max_mb": 4616,
-  "occupancy_before_gc_max_mb": 9386
+  "occupancy_before_gc_max_mb": 9387
  },
  "serve": {
   "exit_code": 0,
   "heap_cap_mb": 8000,
-  "seconds": 23,
-  "container_peak_mb": 3794,
-  "anon_peak_mb": 3781,
+  "seconds": 28,
+  "container_peak_mb": 4824,
+  "anon_peak_mb": 4809,
   "full_gcs": 0,
-  "young_gcs": 31,
-  "gc_pause_total_s": 2,
+  "young_gcs": 32,
+  "gc_pause_total_s": 3,
   "live_after_full_gc_max_mb": null,
-  "occupancy_before_gc_max_mb": 3395
+  "occupancy_before_gc_max_mb": 4393
  }
 }
